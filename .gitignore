@@ -1,0 +1,22 @@
+.coverage
+.ipynb_checkpoints
+.vscode/
+
+# test.
+*_test.py
+
+# data.
+*.pdb
+*.cor
+*.psf
+*.xtc
+*.dcd
+*.npz
+*.xml
+*.log
+*.h5
+
+# pycache.
+__pycache__/
+
+work/

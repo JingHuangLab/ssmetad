@@ -1,0 +1,13 @@
+name: vses
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - scipy=1.18
+  - h5py=3.16
+  - openmm=8.5
+  - coverage
+  - pip
+  - pip:
+      - jax==0.11  # CPU build is sufficient.

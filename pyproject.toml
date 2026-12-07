@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vses"
+version = "0.1.0"
+description = "Sparse Spectral Metadynamics for OpenMM."
+authors = [{ name = "Zilin Song" }]
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "h5py", "openmm", "jax"]
+
+[tool.setuptools.packages.find]
+include = ["vses*"]
+
+[tool.setuptools.package-data]
+"vses.testing" = ["_pdbs/*.pdb"]
